@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Initials avatar for Aditya Joshi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8ecfb"/>
+      <stop offset="1" stop-color="#dff4f1"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f4bd6"/>
+      <stop offset="1" stop-color="#0f9d8a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="160" r="160" fill="url(#bg)"/>
+  <circle cx="160" cy="160" r="132" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="6 10" opacity="0.55"/>
+  <text x="160" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="112" font-weight="700" fill="#1b2340" letter-spacing="4">AJ</text>
+  <text x="160" y="238" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+        font-size="16" letter-spacing="4" fill="#5a6172">PLACEHOLDER</text>
+</svg>

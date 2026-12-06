@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aditya Joshi — B.Tech CSE Student &amp; Web Development Intern</title>
+  <meta name="description" content="Personal portfolio of Aditya Joshi, a B.Tech Computer Science student at Galgotias University learning full-stack web development.">
+  <meta name="author" content="Aditya Joshi">
+  <meta name="theme-color" content="#1b2340">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Keyboard users can jump straight to the content -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Aditya Joshi — back to top">
+        <span class="brand__mark" aria-hidden="true">AJ</span>
+        <span class="brand__text">
+          <span class="brand__name">Aditya Joshi</span>
+          <span class="brand__tagline">B.Tech CSE · Web Development</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button"
+              aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About Me</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME ============ -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Personal portfolio · Week 1 project</p>
+          <h1 id="hero-title">Hi, I'm Aditya Joshi<span class="accent">.</span></h1>
+          <p class="hero__role">
+            B.Tech Computer Science student &amp; Full-Stack Web Development Intern
+          </p>
+          <p class="hero__lead">
+            I'm a second-year CSE student at Galgotias University who likes turning ideas into
+            working web pages. Right now I'm building my front-end fundamentals with plain
+            HTML, CSS and JavaScript — and documenting the journey one project at a time.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">View my projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <ul class="hero__meta" aria-label="Quick facts">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              Greater Noida, India
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10.5V19h14v-8.5"/><path d="M9.5 19v-5h5v5"/></svg>
+              Galgotias University
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+              Open to learning opportunities
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__aside">
+          <div class="profile-card">
+            <img class="profile-card__avatar"
+                 src="assets/avatar.svg"
+                 width="320" height="320"
+                 alt="Initials avatar reading A J — placeholder for a profile photo">
+            <p class="profile-card__badge">Placeholder avatar — swap in your photo</p>
+
+            <dl class="profile-facts">
+              <div>
+                <dt>Currently</dt>
+                <dd>Web Development Intern (virtual)</dd>
+              </div>
+              <div>
+                <dt>Studying</dt>
+                <dd>B.Tech CSE, 2024&ndash;2028</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Front-end basics &rarr; full-stack</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <p class="scroll-hint" aria-hidden="true">Scroll to explore &darr;</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">01 — About me</p>
+          <h2 id="about-title">A student who learns by building</h2>
+          <p class="section-head__lead">
+            I'm at the start of my software journey, and I'd rather show progress than
+            pretend to have experience I don't have yet.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text" data-reveal>
+            <p>
+              I'm <strong>Aditya Joshi</strong>, a B.Tech Computer Science &amp; Engineering
+              student at Galgotias University, Greater Noida. I started with
+              <strong>Java</strong> and object-oriented programming, and I'm now extending that
+              foundation into web development with HTML, CSS and JavaScript.
+            </p>
+            <p>
+              My current internship is a one-month virtual
+              <strong>Full-Stack Web Development</strong> program (4 December 2026 &ndash;
+              1 January 2027), where each week adds one layer: a static portfolio, a React app,
+              a REST API and finally a full-stack application. This page is Week 1.
+            </p>
+            <p>
+              Outside of coursework I use AI tools to speed up research and debugging, and I
+              enjoy the part of programming where something finally renders the way you
+              pictured it. I'm looking for internships and campus projects where I can keep
+              learning in a team.
+            </p>
+          </div>
+
+          <aside class="about-panel" data-reveal>
+            <h3>Quick profile</h3>
+            <dl class="fact-list">
+              <div><dt>Name</dt><dd>Aditya Joshi</dd></div>
+              <div><dt>Role</dt><dd>Student &amp; intern</dd></div>
+              <div><dt>University</dt><dd>Galgotias University</dd></div>
+              <div><dt>Degree</dt><dd>B.Tech CSE (2024&ndash;2028)</dd></div>
+              <div><dt>CGPA</dt><dd>7.6 / 10.0</dd></div>
+              <div><dt>Location</dt><dd>Greater Noida, India</dd></div>
+            </dl>
+            <p class="panel-note">
+              Values shown are from my current resume. Update them here whenever the resume changes.
+            </p>
+          </aside>
+        </div>
+
+        <ul class="highlight-strip" data-reveal>
+          <li>
+            <span class="highlight-strip__num">2</span>
+            <span class="highlight-strip__label">academic projects built</span>
+          </li>
+          <li>
+            <span class="highlight-strip__num">2</span>
+            <span class="highlight-strip__label">certificates completed</span>
+          </li>
+          <li>
+            <span class="highlight-strip__num">1</span>
+            <span class="highlight-strip__label">hackathon internal final</span>
+          </li>
+          <li>
+            <span class="highlight-strip__num">4</span>
+            <span class="highlight-strip__label">weeks in this internship</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">02 — Education</p>
+          <h2 id="education-title">Where I've studied</h2>
+          <p class="section-head__lead">
+            School and college details, newest first. Scores are exactly as printed on my resume.
+          </p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__body">
+              <p class="timeline__period">2024 &ndash; 2028 (expected)</p>
+              <h3>B.Tech — Computer Science &amp; Engineering</h3>
+              <p class="timeline__org">Galgotias University · Greater Noida, India</p>
+              <p class="timeline__detail">
+                CGPA <strong>7.6 / 10.0</strong>. Coursework includes object-oriented
+                programming, data structures and web technologies.
+              </p>
+              <ul class="chip-list chip-list--sm">
+                <li class="chip">Java</li>
+                <li class="chip">OOP</li>
+                <li class="chip">Web basics</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__body">
+              <p class="timeline__period">2024</p>
+              <h3>Senior Secondary (Class XII) — CBSE</h3>
+              <p class="timeline__org">Army Public School · Bareilly, India</p>
+              <p class="timeline__detail">Percentage <strong>74%</strong>.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__body">
+              <p class="timeline__period">2022</p>
+              <h3>Secondary (Class X) — CBSE</h3>
+              <p class="timeline__org">MRS Public School · Bareilly, India</p>
+              <p class="timeline__detail">Percentage <strong>84%</strong>.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="education-extra">
+          <article class="info-card" data-reveal>
+            <h3>Certificates</h3>
+            <ul class="plain-list">
+              <li>
+                <strong>Java for Beginners</strong>
+                <span>Mar &ndash; Apr 2025</span>
+              </li>
+              <li>
+                <strong>Object-Oriented Programming</strong>
+                <span>May &ndash; Jun 2025</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <h3>Achievements</h3>
+            <ul class="plain-list">
+              <li>
+                <strong>Smart India Hackathon (SIH)</strong>
+                <span>Qualified for the final round of the internal college selection.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">03 — Technical skills</p>
+          <h2 id="skills-title">What I can use today</h2>
+          <p class="section-head__lead">
+            Honest split: what I've already used in coursework, and what I'm actively learning
+            during this internship. No skill bars — a tag means I've actually touched it.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <h3><span class="skill-card__dot skill-card__dot--solid" aria-hidden="true"></span>Comfortable with</h3>
+            <ul class="chip-list">
+              <li class="chip chip--solid">Java</li>
+              <li class="chip chip--solid">HTML5</li>
+              <li class="chip chip--solid">CSS3</li>
+              <li class="chip chip--solid">Object-oriented programming</li>
+            </ul>
+            <p class="skill-card__note">Used in academic projects and coursework.</p>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <h3><span class="skill-card__dot skill-card__dot--progress" aria-hidden="true"></span>Learning now</h3>
+            <ul class="chip-list">
+              <li class="chip chip--progress">JavaScript</li>
+              <li class="chip chip--progress">Responsive layout</li>
+              <li class="chip chip--progress">React</li>
+              <li class="chip chip--progress">Node.js &amp; Express</li>
+              <li class="chip chip--progress">REST APIs</li>
+            </ul>
+            <p class="skill-card__note">Covered across weeks 1&ndash;4 of the current internship.</p>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <h3><span class="skill-card__dot skill-card__dot--tool" aria-hidden="true"></span>Tools &amp; workflow</h3>
+            <ul class="chip-list">
+              <li class="chip">Git &amp; GitHub</li>
+              <li class="chip">VS Code</li>
+              <li class="chip">Chrome DevTools</li>
+              <li class="chip">AI productivity tools</li>
+            </ul>
+            <p class="skill-card__note">Version control is used for this project's source.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">04 — Projects</p>
+          <h2 id="projects-title">Things I've built</h2>
+          <p class="section-head__lead">
+            Two academic projects from my resume, plus this portfolio — which is still a work
+            in progress. Repository links are added only once a project is published.
+          </p>
+        </header>
+
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+            <div class="project-card__media">
+              <img src="assets/project-ecommerce.svg" width="640" height="360" loading="lazy"
+                   alt="Stylised wireframe of an online store with a product grid and cart buttons">
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>Prototype E-commerce Website</h3>
+                <span class="status status--done">Completed</span>
+              </div>
+              <p class="project-card__meta">Java · 10 Mar &ndash; 24 Mar 2025</p>
+              <ul class="project-card__points">
+                <li>Built a functional prototype with product listing, user registration and basic order processing.</li>
+                <li>Applied OOP principles to keep the code modular and maintainable.</li>
+                <li>Strengthened my understanding of how a web application is structured end to end.</li>
+              </ul>
+              <ul class="chip-list chip-list--sm">
+                <li class="chip">Java</li>
+                <li class="chip">OOP</li>
+                <li class="chip">Web app basics</li>
+              </ul>
+              <p class="project-card__foot">Source not published yet.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-card__media">
+              <img src="assets/project-chatbot.svg" width="640" height="360" loading="lazy"
+                   alt="Stylised chat window with incoming and outgoing message bubbles">
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>AI-powered Chatbot</h3>
+                <span class="status status--done">Completed</span>
+              </div>
+              <p class="project-card__meta">AI APIs · NLP · 13 Oct &ndash; 24 Oct 2025</p>
+              <ul class="project-card__points">
+                <li>Developed a chatbot that responds to users using natural-language processing.</li>
+                <li>Integrated AI APIs and handled API keys for communication with the AI service.</li>
+                <li>Improved responsiveness and the overall conversation experience.</li>
+              </ul>
+              <ul class="chip-list chip-list--sm">
+                <li class="chip">API integration</li>
+                <li class="chip">NLP</li>
+              </ul>
+              <p class="project-card__foot">Source not published yet.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured" data-reveal>
+            <div class="project-card__media">
+              <div class="project-card__placeholder" aria-hidden="true">
+                <span>&lt;/&gt;</span>
+                <p>screenshot goes here</p>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>Personal Portfolio Website</h3>
+                <span class="status status--wip">In progress</span>
+              </div>
+              <p class="project-card__meta">HTML5 · CSS3 · Vanilla JS · Dec 2026</p>
+              <ul class="project-card__points">
+                <li>The page you're reading: a responsive single-page portfolio with no frameworks.</li>
+                <li>Mobile navigation, scroll-spy, scroll-reveal and a validated contact form.</li>
+                <li>Built as Week 1 of a four-week full-stack internship.</li>
+              </ul>
+              <ul class="chip-list chip-list--sm">
+                <li class="chip">Semantic HTML</li>
+                <li class="chip">CSS Grid &amp; Flexbox</li>
+                <li class="chip">Accessibility</li>
+              </ul>
+              <p class="project-card__foot">Source not published yet.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">05 — Contact</p>
+          <h2 id="contact-title">Let's talk</h2>
+          <p class="section-head__lead">
+            Email is the fastest way to reach me. The form below validates your input on the
+            client side only — it has no backend, so nothing is sent automatically.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-details" data-reveal>
+            <h3>Direct contact</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
+                </span>
+                <span>
+                  <span class="contact-list__label">Email</span>
+                  <a href="mailto:adityajoshi3369@gmail.com">adityajoshi3369@gmail.com</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9 19c-4 1.4-4-2.2-5.6-2.7M15 21v-3.4c0-1 .1-1.5-.5-2 2.4-.3 4.9-1.2 4.9-5.4a4.2 4.2 0 0 0-1.2-2.9 3.9 3.9 0 0 0-.1-2.9s-.9-.3-3 1.1a10.3 10.3 0 0 0-5.4 0C7.6 4.1 6.7 4.4 6.7 4.4a3.9 3.9 0 0 0-.1 2.9A4.2 4.2 0 0 0 5.4 10c0 4.1 2.5 5 4.9 5.4-.6.5-.6 1-.5 2V21"/></svg>
+                </span>
+                <span>
+                  <span class="contact-list__label">GitHub</span>
+                  <a href="https://github.com/AdityaJoshi1027" target="_blank" rel="noopener noreferrer">github.com/AdityaJoshi1027</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M7.5 10v7M7.5 7.2v.1M11.5 17v-4a2.2 2.2 0 0 1 4.4 0v4"/></svg>
+                </span>
+                <span>
+                  <span class="contact-list__label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/aditya-joshi-7909b2332" target="_blank" rel="noopener noreferrer">linkedin.com/in/aditya-joshi-7909b2332</a>
+                </span>
+              </li>
+              <li>
+                <span class="contact-list__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                </span>
+                <span>
+                  <span class="contact-list__label">Location</span>
+                  Knowledge Park 3, Greater Noida, India
+                </span>
+              </li>
+            </ul>
+
+            <p class="availability">
+              <span class="availability__dot" aria-hidden="true"></span>
+              Available for internship projects and campus collaborations.
+            </p>
+          </div>
+
+          <div class="contact-form-wrap" data-reveal>
+            <form class="contact-form" id="contact-form" novalidate>
+              <h3>Send a message</h3>
+
+              <div class="field">
+                <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name"
+                       placeholder="e.g. Priya Sharma" aria-describedby="name-error" required>
+                <p class="field__error" id="name-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email"
+                       placeholder="you@example.com" aria-describedby="email-error" required>
+                <p class="field__error" id="email-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="What is this about?" aria-describedby="subject-error">
+                <p class="field__error" id="subject-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5"
+                          placeholder="Tell me a little about your idea or opportunity…"
+                          aria-describedby="message-error" required></textarea>
+                <p class="field__error" id="message-error" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit">Validate &amp; prepare message</button>
+
+              <p class="form-note">
+                <strong>Demo form:</strong> there is no server connected, so submitting will not
+                send anything. It checks your input and then offers a pre-filled email you can
+                send from your own mail app.
+              </p>
+
+              <!-- Status region is filled by script.js after a valid submission -->
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden>
+                <p class="form-status__title">Your input looks good — but nothing was sent.</p>
+                <p>
+                  This site is a static project with no backend. To actually reach me, use the
+                  pre-filled email link below.
+                </p>
+                <a class="btn btn--primary btn--sm" id="mailto-link" href="mailto:adityajoshi3369@gmail.com">
+                  Open in my email app
+                </a>
+                <button class="btn btn--ghost btn--sm" type="button" id="copy-message">
+                  Copy message instead
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Aditya Joshi. Built with HTML, CSS and vanilla JavaScript.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="https://github.com/AdityaJoshi1027" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/aditya-joshi-7909b2332" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <a class="to-top" id="to-top" href="#home" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6"/><path d="m6 12 6-6 6 6"/></svg>
+  </a>
+</body>
+</html>

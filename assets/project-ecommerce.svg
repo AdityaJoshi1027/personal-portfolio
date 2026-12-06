@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of an e-commerce storefront wireframe">
+  <defs>
+    <linearGradient id="ebg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1fd"/>
+      <stop offset="1" stop-color="#e6f5f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ebg)"/>
+
+  <!-- browser window -->
+  <rect x="60" y="48" width="520" height="264" rx="14" fill="#ffffff" stroke="#c9d1e6" stroke-width="2"/>
+  <rect x="60" y="48" width="520" height="38" rx="14" fill="#f4f6fc"/>
+  <rect x="60" y="72" width="520" height="14" fill="#f4f6fc"/>
+  <circle cx="86" cy="67" r="5" fill="#d76b6b"/>
+  <circle cx="104" cy="67" r="5" fill="#e0b356"/>
+  <circle cx="122" cy="67" r="5" fill="#6bb98a"/>
+  <rect x="150" y="60" width="180" height="14" rx="7" fill="#e2e7f4"/>
+
+  <!-- product grid -->
+  <g fill="#dfe6f7">
+    <rect x="90" y="112" width="132" height="90" rx="8"/>
+    <rect x="254" y="112" width="132" height="90" rx="8"/>
+    <rect x="418" y="112" width="132" height="90" rx="8"/>
+  </g>
+  <g fill="#b9c6ea">
+    <rect x="104" y="126" width="104" height="46" rx="6"/>
+    <rect x="268" y="126" width="104" height="46" rx="6"/>
+    <rect x="432" y="126" width="104" height="46" rx="6"/>
+  </g>
+  <g fill="#7f90c2">
+    <rect x="104" y="182" width="70" height="8" rx="4"/>
+    <rect x="268" y="182" width="86" height="8" rx="4"/>
+    <rect x="432" y="182" width="60" height="8" rx="4"/>
+  </g>
+
+  <!-- cart button -->
+  <rect x="418" y="216" width="132" height="34" rx="17" fill="#2f4bd6"/>
+  <rect x="446" y="229" width="76" height="8" rx="4" fill="#ffffff" opacity="0.85"/>
+  <rect x="90" y="216" width="132" height="34" rx="17" fill="#0f9d8a"/>
+  <rect x="118" y="229" width="76" height="8" rx="4" fill="#ffffff" opacity="0.85"/>
+
+  <!-- price tags -->
+  <g fill="#ffffff" stroke="#c9d1e6">
+    <rect x="104" y="262" width="104" height="28" rx="8"/>
+    <rect x="268" y="262" width="104" height="28" rx="8"/>
+    <rect x="432" y="262" width="104" height="28" rx="8"/>
+  </g>
+  <g fill="#9aa6c4">
+    <rect x="118" y="273" width="44" height="7" rx="3.5"/>
+    <rect x="282" y="273" width="56" height="7" rx="3.5"/>
+    <rect x="446" y="273" width="38" height="7" rx="3.5"/>
+  </g>
+</svg>
