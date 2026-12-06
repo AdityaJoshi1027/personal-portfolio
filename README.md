@@ -6,6 +6,9 @@ Development internship (Codomax Digital Solutions, 4 Dec 2026 – 1 Jan 2027).
 Plain HTML5, CSS3 and vanilla JavaScript. No frameworks, no build step, no backend,
 no external fonts or CDNs — the whole site is three files plus a small `assets/` folder.
 
+**Live site:** <https://adityajoshi1027.github.io/personal-portfolio/>
+**Source:** <https://github.com/AdityaJoshi1027/personal-portfolio>
+
 ---
 
 ## Overview
@@ -201,25 +204,34 @@ python -m http.server 8000
 
 ---
 
-## Deploying with GitHub Pages (optional)
+## Deployment (GitHub Pages) — done
 
-1. Create a new **public** repository on GitHub (do not use a README template).
-2. Push this project (see the Git commands below).
-3. In the repository: **Settings → Pages**.
-4. Under *Build and deployment*, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/ (root)**, then **Save**.
-6. Wait about a minute. Your site appears at
-   `https://<your-username>.github.io/<repository-name>/`.
+This project is already deployed. Live at:
+<https://adityajoshi1027.github.io/personal-portfolio/>
 
-Because all paths in this project are relative (`style.css`, `assets/…`), it works from
-a repository subpath without any changes.
+Configuration in use: repository **Settings → Pages → Deploy from a branch**,
+branch `main`, folder `/ (root)`. Every push to `main` redeploys automatically,
+usually within a minute.
+
+All paths are relative (`style.css`, `assets/…`), so the site works from the
+`/personal-portfolio/` subpath without changes. To deploy your own copy, follow the
+same three steps on your own repository.
 
 ---
 
-## Git: initialize and push
+## Git: how this was pushed
 
-Run these from inside the `personal-portfolio` folder. Replace the placeholder URL with
-your own repository URL — **nothing here publishes automatically**.
+The commands actually used for this repository:
+
+```bash
+git init -b main
+git add -A
+git commit -m "Week 1: personal portfolio in HTML, CSS and vanilla JavaScript"
+git remote add origin https://github.com/AdityaJoshi1027/personal-portfolio.git
+git push -u origin main
+```
+
+For a repository of your own, swap the URL:
 
 ```bash
 git init
