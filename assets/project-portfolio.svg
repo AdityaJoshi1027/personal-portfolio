@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of a portfolio website layout">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1fd"/>
+      <stop offset="1" stop-color="#e6f5f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#pbg)"/>
+
+  <!-- browser chrome -->
+  <rect x="56" y="44" width="528" height="272" rx="14" fill="#ffffff" stroke="#c9d1e6" stroke-width="2"/>
+  <rect x="56" y="44" width="528" height="36" rx="14" fill="#f4f6fc"/>
+  <rect x="56" y="66" width="528" height="14" fill="#f4f6fc"/>
+  <circle cx="82" cy="62" r="4.5" fill="#d76b6b"/>
+  <circle cx="99" cy="62" r="4.5" fill="#e0b356"/>
+  <circle cx="116" cy="62" r="4.5" fill="#6bb98a"/>
+  <rect x="146" y="55" width="150" height="13" rx="6.5" fill="#e2e7f4"/>
+
+  <!-- top nav -->
+  <rect x="78" y="96" width="46" height="10" rx="5" fill="#2f4bd6"/>
+  <g fill="#c3cde6">
+    <rect x="300" y="97" width="34" height="8" rx="4"/>
+    <rect x="348" y="97" width="34" height="8" rx="4"/>
+    <rect x="396" y="97" width="34" height="8" rx="4"/>
+  </g>
+  <rect x="452" y="92" width="52" height="18" rx="9" fill="#1b2340"/>
+
+  <!-- hero heading -->
+  <rect x="78" y="134" width="180" height="16" rx="8" fill="#1b2340"/>
+  <rect x="78" y="160" width="130" height="16" rx="8" fill="#1b2340"/>
+  <g fill="#c9d3ea">
+    <rect x="78" y="190" width="200" height="7" rx="3.5"/>
+    <rect x="78" y="204" width="170" height="7" rx="3.5"/>
+  </g>
+  <rect x="78" y="224" width="66" height="20" rx="10" fill="#2f4bd6"/>
+  <rect x="152" y="224" width="66" height="20" rx="10" fill="none" stroke="#c7cfe3" stroke-width="1.5"/>
+
+  <!-- avatar block -->
+  <circle cx="452" cy="196" r="52" fill="#e8ecfb" stroke="#d3daf8" stroke-width="2"/>
+  <circle cx="452" cy="180" r="17" fill="#b9c6ea"/>
+  <path d="M424 224c0-16 13-26 28-26s28 10 28 26z" fill="#b9c6ea"/>
+
+  <!-- section cards row -->
+  <g fill="#f4f6fc" stroke="#dde2f0">
+    <rect x="78" y="264" width="150" height="34" rx="8"/>
+    <rect x="240" y="264" width="150" height="34" rx="8"/>
+    <rect x="402" y="264" width="150" height="34" rx="8"/>
+  </g>
+  <g fill="#b9c6ea">
+    <rect x="92" y="276" width="60" height="6" rx="3"/>
+    <rect x="254" y="276" width="72" height="6" rx="3"/>
+    <rect x="416" y="276" width="54" height="6" rx="3"/>
+  </g>
+  <g fill="#d5ddef">
+    <rect x="92" y="288" width="94" height="4" rx="2"/>
+    <rect x="254" y="288" width="80" height="4" rx="2"/>
+    <rect x="416" y="288" width="100" height="4" rx="2"/>
+  </g>
+</svg>
